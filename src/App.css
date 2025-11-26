@@ -1,9 +1,13 @@
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
 .App {
   text-align: center;
 }
 
 .App-logo {
-  height: 40vmin;
+  /* height: 40vmin; */
   pointer-events: none;
 }
 
@@ -36,3 +40,75 @@
     transform: rotate(360deg);
   }
 }
+.iconButton{
+  transition: all 0.2;
+}
+.iconButton:hover{
+  background-color:#909090!important;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.todoCard {
+  transition: all 0.2;
+}
+.todoCard:hover {
+  padding-top:1px;
+  padding-bottom:1px;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.MuiOutlinedInput-notchedOutline{
+  /* border: 1px solid red !important; */
+  border-color: #9e9e9e !important;
+}
+label{
+  color: white !important;
+} 
+input {
+  color: white !important;
+  /* border: 2px solid red !important; */
+}
+
+.css-10d30g3-MuiPaper-root-MuiDialog-paper{
+  background-color:#424242 !important;
+  color:white !important;
+
+
+}
+
+.css-11wa1aq-MuiTypography-root-MuiDialogContentText-root{
+  color:#ffffffe3 !important;
+}
+.css-1qqk8mn-MuiButtonBase-root-MuiToggleButton-root.Mui-selected{
+  background-color:#424242 !important;
+}
+
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+
+
+/* CUSTOM FONTS  */
+@font-face {
+  font-family:Alexandria;
+  src: url("../public/fonts/Alexandria-Regular.ttf");
+  font-weight:normal;
+}
+@font-face {
+  font-family:Alexandria;
+  src: url("../public/fonts/Alexandria-Bold.ttf");
+  font-weight: bold;
+}
+@font-face {
+  font-family:Alexanderia;
+  src: url("../public/fonts/Alexandria-Light.ttf");
+  font-weight: 200;
+}
+@font-face {
+  font-family:Alexandria;
+  src: url("../public/fonts/Alexandria-Black.ttf");
+  font-weight: 900;
+}
+
+/* //CUSTOM FONTS // */
